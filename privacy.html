@@ -28,16 +28,17 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-top:1px so
 <tr><td>A club you start</td><td>The club's name, its code and an ID for who started it, on Firebase. Anyone signed in who has the code can read the name; nobody can list clubs.</td></tr>
 <tr><td>Club data you share</td><td>A copy of one club's player names, levels and results, on Firebase under a 7-character share code. It can be read for 24 hours by anyone signed in who has the code. After that nobody can read it, and the sharer's app deletes it the next time it opens. The app imports it only for people in the same club.</td></tr>
 <tr><td>Cheers on a live link</td><td>Counts of claps, fire and wow for each side of a live match, kept with the shared tournament. No names are kept with them; sending one uses an anonymous Firebase sign-in, like scorers.</td></tr>
+<tr><td>A "Who's playing?" poll</td><td>What, when and where the organiser types, and each answer's name and In or Out, on Firebase with the poll. Anyone with the poll's link can read them. Answering uses an anonymous Firebase sign-in. The organiser's app deletes the poll and its answers a day after it closes, the next time it opens.</td></tr>
 <tr><td>Scorers without a Google account</td><td>An anonymous Firebase ID and the name they type, stored with the tournament they score.</td></tr></table>
 <h2>What the app sends, and to whom</h2>
-<ul><li><b>Google Firebase</b> (sign-in and the copies described above), only when you sign in, share a tournament, score one, start or join a club, share or import club data, or cheer.</li>
+<ul><li><b>Google Firebase</b> (sign-in and the copies described above), only when you sign in, share a tournament, score one, start or join a club, share or import club data, cheer, or make or answer a poll.</li>
 <li><b>Update check:</b> once a day the app reads a small version file from bouncebadminton.com. It sends nothing about you. You can turn it off in Help and info → About. The Android app downloads updates from GitHub, which hosts our releases.</li>
 <li><b>WhatsApp:</b> only the message you choose to share, when you tap a share button.</li></ul>
 <p>bouncebadminton.com is hosted by GitHub Pages, which, like any web host, may log visitors' IP addresses for security. We don't receive or use those logs.</p>
 <h2>Your choices</h2>
 <ul><li>Use the app without an account: everything stays on your phone.</li>
 <li>Sign out any time in Account. Your data stays on the phone.</li>
-<li><b>Delete everything:</b> in the app, go to Account → Delete account and data. This deletes your account copy, the tournaments you shared, your scorer entries, the clubs you started, the share codes you made, your sign-in and the data on your phone. Results you scored in someone else's tournament stay part of their tournament.</li></ul>
+<li><b>Delete everything:</b> in the app, go to Account → Delete account and data. This deletes your account copy, the tournaments you shared, your scorer entries, the clubs you started, the share codes and polls you made, your sign-in and the data on your phone. Results you scored in someone else's tournament stay part of their tournament.</li></ul>
 <h2>Children</h2>
 <p>The app is for players of all ages, but a Google account is needed to sign in, so children should sign in only with a parent's permission.</p>
 <h2>Changes and contact</h2>
